@@ -15,7 +15,7 @@ def day2part1():
     curr = 0
     for char in line:
         dest=Waypoint[char].value
-        if dest == moves:
+        if dest == curr:
             moves += 6
         else:
             dist = dest-curr
@@ -26,8 +26,7 @@ def day2part1():
 
     print(moves)
 
-
-
-
+# def day2part2():
 
 day2part1()
+# day2part2()
